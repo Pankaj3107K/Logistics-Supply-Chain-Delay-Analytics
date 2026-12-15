@@ -2,7 +2,7 @@
 
 An end-to-end Big Data and Business Intelligence project analyzing e-commerce shipping delays, warehouse performance, and customer support trends using **Databricks SQL** and **Microsoft Power BI**.
 
-![Dashboard Preview](https://github.com/Pankaj3107K/Logistics-Supply-Chain-Delay-Analytics/blob/e4bc3c709e12177bb8f1db12f30e7b1bad0f1c25/Dashboard%20Preview.jpeg)
+![Dashboard Preview]()
 
 ## Architecture & Workflow
 1. **Data Ingestion & Storage (Databricks):** Ingested raw e-commerce shipping records (`Train.csv` -> `raw_ecommerce_shipping`) into Databricks Lakehouse.
